@@ -6,7 +6,7 @@ members = ["update_icons", "build_icons"]
 authors = ["Aaron Erhardt <aaron.erhardt@t-online.de>"]
 version = "0.10.1"
 edition = "2021"
-rust-version = "1.75"
+rust-version = "1.83"
 license = "(Apache-2.0 OR MIT) AND CC0-1.0 AND MIT"
 description = "Icons for gtk-rs and Relm4 applications"
 
@@ -37,7 +37,7 @@ categories.workspace = true
 exclude = ["source/"]
 
 [dependencies]
-gtk = { version = "0.10", package = "gtk4" }
+gtk = { version = "0.11", package = "gtk4" }
 
 [package.metadata.docs.rs]
 all-features = true
